@@ -8,8 +8,14 @@ export const test = base.extend<{
   articleWithOneTag;
   createArticlePage;
   viewArticlePage;
+  secondArticleWithoutTags;
 }>({
   articleWithoutTags: async ({ logger }, use) => {
+    const article = generateNewArticleData(logger);
+
+    await use(article);
+  },
+  secondArticleWithoutTags: async ({ logger }, use) => {
     const article = generateNewArticleData(logger);
 
     await use(article);

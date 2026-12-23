@@ -21,7 +21,7 @@ export class HomePage {
   }
 
   yourFeedAuthorName(username) {
-    return this.page.getByRole('link', { name: `${username}` });
+    return this.page.getByRole('link', { name: `${username}` }).first();
   }
 
   async clickNewArticleLink() {
@@ -90,12 +90,6 @@ export class HomePage {
   async clickSettingsButton() {
     await test.step(`Click the 'Settings' button`, async () => {
       await this.settingsButton.click();
-    });
-  }
-
-  async waitForUrl() {
-    await test.step(`Wait for the page URL'`, async () => {
-      await this.page.waitForURL();
     });
   }
 

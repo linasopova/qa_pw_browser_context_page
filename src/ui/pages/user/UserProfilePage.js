@@ -84,12 +84,6 @@ export class UserProfilePage {
     });
   }
 
-  async waitForTimeout(ms) {
-    await test.step(`Wait for ${ms} ms`, async () => {
-      await this.waitForTimeout(ms);
-    });
-  }
-
   async assertMyPostsTabIsVisible() {
     await test.step(`Assert the 'My Posts' tab is visible`, async () => {
       await expect(this.myPostsTab).toBeVisible();
