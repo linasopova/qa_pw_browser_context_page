@@ -39,7 +39,6 @@ test('View an article updated by another user', async ({
   await editArticlePage.updateArticleText(updatedText);
   await editArticlePage.clickUpdateArticleButton();
 
-  await viewArticlePageReader.waitForUrl();
   await viewArticlePageReader.reload();
   await viewArticlePageReader.assertArticleTitleIsVisible(updatedTitle);
   await viewArticlePageReader.assertArticleTextIsVisible(updatedText);

@@ -65,12 +65,6 @@ export class UserProfilePage {
     });
   }
 
-  async waitForUrl() {
-    await test.step(`Wait for the page URL'`, async () => {
-      await this.page.waitForURL();
-    });
-  }
-
   async assertUnfollowedArticleTitleIsNotVisible(title) {
     // eslint-disable-next-line max-len
     await test.step(`Assert the unfollowed article is not visible`, async () => {

@@ -91,12 +91,6 @@ export class ViewArticlePage {
     });
   }
 
-  async waitForUrl() {
-    await test.step(`Wait for the page URL'`, async () => {
-      await this.page.waitForURL();
-    });
-  }
-
   async clickEditArticleButton() {
     await test.step(`Click the 'Edit Article' button`, async () => {
       await this.page.getByText('Edit Article').first().click();
